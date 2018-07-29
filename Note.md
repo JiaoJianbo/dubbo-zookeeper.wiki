@@ -24,4 +24,8 @@
    ```
 
 2. 由于本地网络的原因，maven仓库中很多jar包没有完整的下载。如下图显示，
+   ![sha1-in-progress](https://github.com/JiaoJianbo/dubbo-zookeeper/blob/master/wiki/images/sha1-in-progress.jpg)
+   
+   jar包其实已经下载下来了，sha1校验文件没有完全下载，但是在eclipse中看到jar包可以正常引入，只是使用过程中仍然会报`ClassNotFoundException`的错误信息。只好手动删除仓库中的这个包（本例中就是jmockit 1.3.3的包），让maven重新下载一下就好了。
+   ![](https://github.com/JiaoJianbo/dubbo-zookeeper/blob/master/wiki/images/sha1.jpg)
    
